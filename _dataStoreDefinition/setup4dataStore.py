@@ -17,8 +17,7 @@
 # MAGIC create schema if not exists tables4eventlog;
 # MAGIC --
 # MAGIC -- agent_tools: UC functions and tables owned by the LLM agent layer (Her Majesty Reshma the Boss's scope).
-# MAGIC -- This schema is NOT written by the simulation engine. It is populated separately via the
-# MAGIC -- UC_Functions notebook in the LLM agent package (dbx-agentic-ai-project-test-llm-reorder-agent-package).
+# MAGIC -- This schema is NOT written by the simulation engine. It is populated separately via the UC_Functions notebook in the test codebase for this agent is stored in the directory `test_reorder_llm_agent`.
 # MAGIC -- It is declared here so that the full catalog layout is visible in one place.
 # MAGIC create schema if not exists agent_tools;
 

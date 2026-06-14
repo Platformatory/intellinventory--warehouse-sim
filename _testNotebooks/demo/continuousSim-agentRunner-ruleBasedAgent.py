@@ -49,7 +49,7 @@
 
 import yaml
  
-_CONFIG_PATH = "/Workspace/Repos/mistermilvusmigrans@gmail.com/dbx-agentic-ai-project--warehouse-sim-package/sim_config_files/sim_config--2026-05-31--rule_based_agent--2.yaml"
+_CONFIG_PATH = "/Workspace/Repos/mistermilvusmigrans@gmail.com/intellinventory--warehouse-sim-package/sim_config_files/sim_config--2026-05-31--rule_based_agent--2.yaml"
  
 with open(_CONFIG_PATH, "r") as _f:
     _cfg = yaml.safe_load(_f)
@@ -142,7 +142,7 @@ if AGENT_TYPE == "llm":
 
 import sys
 
-PACKAGE_ROOT = "/Workspace/Repos/mistermilvusmigrans@gmail.com/dbx-agentic-ai-project--warehouse-sim-package"
+PACKAGE_ROOT = "/Workspace/Repos/mistermilvusmigrans@gmail.com/intellinventory--warehouse-sim-package"
 if PACKAGE_ROOT not in sys.path:
     sys.path.insert(0, PACKAGE_ROOT)
 

@@ -37,7 +37,7 @@
 
 import sys
 
-PACKAGE_ROOT = "/Workspace/Repos/mistermilvusmigrans@gmail.com/dbx-agentic-ai-project--warehouse-sim-package"
+PACKAGE_ROOT = "/Workspace/Repos/mistermilvusmigrans@gmail.com/intellinventory--warehouse-sim-package"
 if PACKAGE_ROOT not in sys.path:
     sys.path.insert(0, PACKAGE_ROOT)
 
@@ -636,7 +636,7 @@ from datetime import datetime, timezone
 
 import sys
 
-PACKAGE_ROOT = "/Workspace/Repos/mistermilvusmigrans@gmail.com/dbx-agentic-ai-project--warehouse-sim-package"
+PACKAGE_ROOT = "/Workspace/Repos/mistermilvusmigrans@gmail.com/intellinventory--warehouse-sim-package"
 if PACKAGE_ROOT not in sys.path:
     sys.path.insert(0, PACKAGE_ROOT)
 

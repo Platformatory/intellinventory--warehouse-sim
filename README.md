@@ -1,4 +1,4 @@
-<h1>Intellinventory:<br><i>Warehouse Simulation</i></h1>
+<h1>Intellinventory<br><i>Warehouse Simulation</i></h1>
 
 *Inventory management intelligence via Databricks-native agentic AI.*
 
